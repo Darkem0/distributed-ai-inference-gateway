@@ -1,0 +1,9 @@
+services:
+  mock-stt-worker:
+    build: .
+    command: ["python", "-m", "inference_gateway.mock_worker", "--name", "mock-stt", "--capability", "stt", "--port", "8080"]
+    ports: ["8091:8080"]
+  mock-llm-worker:
+    build: .
+    command: ["python", "-m", "inference_gateway.mock_worker", "--name", "mock-llm", "--capability", "llm", "--port", "8080"]
+    ports: ["8092:8080"]

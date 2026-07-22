@@ -1,0 +1,8 @@
+{
+  "fixture_license": "Generated synthetic requests; no prompts or customer content.",
+  "requests": [
+    {"id": "synthetic-001", "capability": "stt", "payload": {"audio_descriptor": "short"}},
+    {"id": "synthetic-002", "capability": "llm", "payload": {"task": "return a generic JSON object"}},
+    {"id": "synthetic-003", "capability": "llm", "payload": {"task": "summarize synthetic text"}}
+  ]
+}
